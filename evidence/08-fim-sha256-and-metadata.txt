@@ -1,0 +1,10 @@
+ sha256sum /etc/soc-lab-canary.conf && sudo stat /etc/soc-lab-canary.conf && sudo grep -i "soc-lab-canary" /var/ossec/logs/ossec.log
+d1e34b4f5144ee25b4276acc6c5fff23412d66e4af7807a5755f97f82952be4d  /etc/soc-lab-canary.conf
+  File: /etc/soc-lab-canary.conf
+  Size: 65              Blocks: 8          IO Block: 4096   regular file
+Device: 259,1   Inode: 2870        Links: 1
+Access: (0644/-rw-r--r--)  Uid: (    0/    root)   Gid: (    0/    root)
+Access: 2026-12-22 16:23:16.616249360 +0000
+Modify: 2026-12-22 16:23:16.611249192 +0000
+Change: 2026-12-22 16:23:16.611249192 +0000
+ Birth: 2026-12-22 16:23:11.583080446 +0000

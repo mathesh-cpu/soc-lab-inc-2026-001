@@ -1,0 +1,36 @@
+sudo grep -E "Failed password|Invalid user" /var/log/auth.log | tail -n 24
+2026-12-22T16:20:11.709888+00:00 ip-172-31-37-120 sshd[4472]: Invalid user admin from 127.0.0.1 port 56472
+2026-12-22T16:20:14.195324+00:00 ip-172-31-37-120 sshd[4472]: Failed password for invalid user admin from 127.0.0.1 port 56472 ssh2
+2026-12-22T16:20:14.932558+00:00 ip-172-31-37-120 sshd[4478]: Invalid user admin from 127.0.0.1 port 49166
+2026-12-22T16:20:16.494077+00:00 ip-172-31-37-120 sshd[4478]: Failed password for invalid user admin from 127.0.0.1 port 49166 ssh2
+2026-12-22T16:20:18.175541+00:00 ip-172-31-37-120 sshd[4484]: Invalid user oracle from 127.0.0.1 port 49176
+2026-12-22T16:20:20.621783+00:00 ip-172-31-37-120 sshd[4484]: Failed password for invalid user oracle from 127.0.0.1 port 49176 ssh2
+2026-12-22T16:20:21.967562+00:00 ip-172-31-37-120 sshd[4488]: Invalid user oracle from 127.0.0.1 port 49182
+2026-12-22T16:20:23.827334+00:00 ip-172-31-37-120 sshd[4488]: Failed password for invalid user oracle from 127.0.0.1 port 49182 ssh2
+2026-12-22T16:20:25.766630+00:00 ip-172-31-37-120 sshd[4494]: Invalid user oracle from 127.0.0.1 port 46772
+2026-12-22T16:20:27.840581+00:00 ip-172-31-37-120 sshd[4494]: Failed password for invalid user oracle from 127.0.0.1 port 46772 ssh2
+2026-12-22T16:20:29.536245+00:00 ip-172-31-37-120 sshd[4500]: Invalid user deploy from 127.0.0.1 port 46774
+2026-12-22T16:20:31.824833+00:00 ip-172-31-37-120 sshd[4500]: Failed password for invalid user deploy from 127.0.0.1 port 46774 ssh2
+2026-12-22T16:20:33.070624+00:00 ip-172-31-37-120 sshd[4504]: Invalid user deploy from 127.0.0.1 port 46776
+2026-12-22T16:20:34.908213+00:00 ip-172-31-37-120 sshd[4504]: Failed password for invalid user deploy from 127.0.0.1 port 46776 ssh2
+2026-12-22T16:20:36.562566+00:00 ip-172-31-37-120 sshd[4512]: Invalid user deploy from 127.0.0.1 port 44178
+2026-12-22T16:20:38.811300+00:00 ip-172-31-37-120 sshd[4512]: Failed password for invalid user deploy from 127.0.0.1 port 44178 ssh2
+2026-12-22T16:20:40.070793+00:00 ip-172-31-37-120 sshd[4516]: Invalid user testuser from 127.0.0.1 port 44190
+2026-12-22T16:20:41.868050+00:00 ip-172-31-37-120 sshd[4516]: Failed password for invalid user testuser from 127.0.0.1 port 44190 ssh2
+2026-12-22T16:20:43.625518+00:00 ip-172-31-37-120 sshd[4520]: Invalid user testuser from 127.0.0.1 port 44192
+2026-12-22T16:20:45.502908+00:00 ip-172-31-37-120 sshd[4520]: Failed password for invalid user testuser from 127.0.0.1 port 44192 ssh2
+2026-12-22T16:20:47.203143+00:00 ip-172-31-37-120 sshd[4528]: Invalid user testuser from 127.0.0.1 port 40612
+2026-12-22T16:20:49.297278+00:00 ip-172-31-37-120 sshd[4528]: Failed password for invalid user testuser from 127.0.0.1 port 40612 ssh2
+2026-12-22T16:21:01.299390+00:00 ip-172-31-37-120 sudo:   ubuntu : TTY=pts/1 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep 'Failed password' /var/log/auth.log
+2026-12-23T08:47:10.061732+00:00 ip-172-31-37-120 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep -E 'Failed password|Invalid user' /var/log/auth.log
+
+
+
+
+ sudo grep "Accepted" /var/log/auth.log
+2026-12-22T09:42:50.100859+00:00 ip-172-31-37-120 sshd[1043]: Accepted publickey for ubuntu from <REDACTED_ADMIN_IP> port 56531 ssh2: RSA SHA256:CQp+zONRE4LwJspJDhN0txWSEnjCZKIWjk8DbMYMg1M
+2026-12-22T11:20:17.988611+00:00 ip-172-31-37-120 sshd[1644]: Accepted publickey for ubuntu from <REDACTED_ADMIN_IP> port 56108 ssh2: RSA SHA256:CQp+zONRE4LwJspJDhN0txWSEnjCZKIWjk8DbMYMg1M
+2026-12-22T15:59:23.562376+00:00 ip-172-31-37-120 sshd[2123]: Accepted publickey for ubuntu from <REDACTED_ADMIN_IP> port 57050 ssh2: RSA SHA256:CQp+zONRE4LwJspJDhN0txWSEnjCZKIWjk8DbMYMg1M
+2026-12-22T16:15:58.909302+00:00 ip-172-31-37-120 sshd[2512]: Accepted publickey for ubuntu from <REDACTED_ADMIN_IP> port 56952 ssh2: RSA SHA256:CQp+zONRE4LwJspJDhN0txWSEnjCZKIWjk8DbMYMg1M
+2026-12-23T08:46:44.734266+00:00 ip-172-31-37-120 sshd[1231]: Accepted publickey for ubuntu from <REDACTED_ADMIN_IP> port 56722 ssh2: RSA SHA256:CQp+zONRE4LwJspJDhN0txWSEnjCZKIWjk8DbMYMg1M
+2026-12-23T08:52:09.692441+00:00 ip-172-31-37-120 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep Accepted /var/log/auth.log

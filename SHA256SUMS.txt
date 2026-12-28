@@ -1,0 +1,10 @@
+﻿fb129e5963966f0aaebcb7e7f84593730b31d52b812e73c06df1dfe57eb9d5ec  evidence/07-auth-log-triage-evidence.txt
+1974bab04e063190eb14b5e094887441935bc0908f603bd710ec9803e24c4d04  evidence/08-fim-sha256-and-metadata.txt
+d4c09f61532403650b666f2ea77324a48657c2746685557d3a3ed4098b67cdd0  evidence/09-project-1-findings-summary.txt
+f650ff328336afba1a41f4479b9fa98570005ca1c55d2f5358d7bc6dafe7ecef  logs/logs 1.txt
+d38047fc7dd06d8a92cfef45a2ec7a2c6214e5d2b4b863e14717235282a55d3d  screenshots/01-wazuh-cis-baseline-score.png
+360794d2ec2e67f7a565f360ac6debc1427ee20c26157d76a6688b74fcc0f700  screenshots/02-wazuh-bruteforce-alert-spike.png
+86c7c10e561aa44f54533c4c38130d11ca4d8116a1b804ca98995f7823102c33  screenshots/03-wazuh-siem-findings-table.png
+1bbd63ee26912ed70827fa8be5474e4fbfa135c3cbf982380e9f64d4d527f76d  screenshots/04-raw-auth-log-bruteforce.png
+91c436ff507f9a142ef6a1bfd20ab59446954063266c32a776dc70986ccfbe39  screenshots/05-accepted-logins-and-fim-sha256.png
+3fb2c5b40be53cc43c9730a3a4aad53ff12c9a26b70ee4a005efe30506180f2a  screenshots/06-fail2ban-automated-ip-ban.png

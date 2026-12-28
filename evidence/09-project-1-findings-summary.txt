@@ -1,0 +1,23 @@
+====================================================================
+INC-2026-001: LINUX SSH BRUTE-FORCE TRIAGE & ENDPOINT HARDENING
+====================================================================
+
+1. INCIDENT OVERVIEW & TELEMETRY SOURCES
+--------------------------------------------------------------------
+Target Host:      soc-ubuntu-target (Ubuntu Linux)
+SIEM / EDR Tool:  Wazuh Manager & Wazuh Agent
+Primary Logs:     /var/log/auth.log, Wazuh Security Events, FIM Alerts
+MITRE ATT&CK:     T1110 (Brute Force), T1078 (Valid Accounts)
+
+2. KEY FINDINGS (TRIAGE & LOG ANALYSIS)
+--------------------------------------------------------------------
+- Wazuh dashboard triggered a high-frequency spike of SSH authentication failure alerts targeting privileged and default usernames (root, admin, ubuntu).
+- Inspection of /var/log/auth.log confirmed automated "Failed password" and "Invalid user" bursts originating from external attacker source IP(s) documented in 07-auth-log-triage-evidence.txt.
+- Verified subsequent legitimate administrative access occurred strictly via SSH public-key authentication ("Accepted publickey") with zero unauthorized password logins.
+
+3. CONTAINMENT, HARDENING & VERIFICATION
+--------------------------------------------------------------------
+- Enforced key-based SSH authentication and disabled root password login in /etc/ssh/sshd_config.
+- Enabled and verified fail2ban SSH jail to automatically ban repeat brute-force source IPs.
+- Verified host firewall (UFW) ingress rules restricting management access.
+- Confirmed Wazuh File Integrity Monitoring (FIM) active on critical authentication and configuration paths (/etc/ssh/sshd_config, /etc/passwd, /etc/shadow).
